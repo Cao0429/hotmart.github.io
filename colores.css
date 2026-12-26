@@ -1,0 +1,44 @@
+/* COLORES DE LA PÁGINA
+   Formato oklch(claridad intensidad tono). También puedes poner un color normal, ej: #8f2947
+   --primary = color de botones y destacados    --background = fondo
+   --foreground = texto    --ink = sección oscura    --gold = detalles dorados
+   --radius = qué tan redondas son las esquinas */
+:root {
+  --radius: 1rem;
+  --background: oklch(0.978 0.012 70);
+  --foreground: oklch(0.25 0.035 15);
+  --card: oklch(0.995 0.005 70);
+  --card-foreground: oklch(0.25 0.035 15);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --primary: oklch(0.46 0.135 8);
+  --primary-foreground: oklch(0.985 0.01 70);
+  --secondary: oklch(0.94 0.028 35);
+  --secondary-foreground: oklch(0.3 0.06 12);
+  --muted: oklch(0.955 0.016 60);
+  --muted-foreground: oklch(0.47 0.03 20);
+  --accent: oklch(0.93 0.035 30);
+  --accent-foreground: oklch(0.3 0.06 12);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0.01 70);
+  --border: oklch(0.895 0.025 45);
+  --input: oklch(0.895 0.025 45);
+  --ring: oklch(0.46 0.135 8);
+  --ink: oklch(0.23 0.04 10);
+  --ink-foreground: oklch(0.96 0.018 60);
+  --gold: oklch(0.72 0.085 50);
+  --blush: oklch(0.9 0.045 25);
+  --chart-1: oklch(0.46 0.135 8);
+  --chart-2: oklch(0.72 0.085 50);
+  --chart-3: oklch(0.9 0.045 25);
+  --chart-4: oklch(0.6 0.1 20);
+  --chart-5: oklch(0.35 0.06 12);
+  --sidebar: oklch(0.965 0.014 60);
+  --sidebar-foreground: oklch(0.25 0.035 15);
+  --sidebar-primary: oklch(0.46 0.135 8);
+  --sidebar-primary-foreground: oklch(0.985 0.01 70);
+  --sidebar-accent: oklch(0.93 0.035 30);
+  --sidebar-accent-foreground: oklch(0.3 0.06 12);
+  --sidebar-border: oklch(0.895 0.025 45);
+  --sidebar-ring: oklch(0.46 0.135 8);
+}
